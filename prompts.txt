@@ -1,0 +1,19 @@
+ICT LAB 13 — AI PROMPTS DOCUMENTATION
+Project: Campus Fest 2026 — Event Promotion Page
+
+1. Business / personal brand identity
+"Create a friendly, modern identity for a university student festival called Campus Fest 2026. The audience is university students. Suggest a short tagline, a navy-blue and warm-gold colour palette, and a welcoming tone."
+
+2. Section headings and body content
+"Write concise website copy for a one-page university festival website. Include an introduction, event highlights, a sample schedule, and a registration call to action. Keep the language clear, student-friendly, and suitable for a university event."
+
+3. Activity descriptions
+"Write short, engaging descriptions for four student festival activities: live performances, creative showcases, games and challenges, and food stalls. Avoid making claims about confirmed performers or vendors."
+
+4. Contact information and details
+"Suggest professional placeholder contact details and neutral event information for a fictional student festival website. Clearly label the schedule and contact information as sample/demo content."
+
+5. Website structure and accessibility
+"Suggest a semantic HTML5 structure for a responsive single-page event promotion website with a header, navigation, main content sections, validated contact/registration form, and footer. Include accessibility suggestions such as labels and aria-live feedback."
+
+Note: AI-generated content was reviewed and adapted for this educational demonstration. Event date, schedule, and contact details are sample project content.

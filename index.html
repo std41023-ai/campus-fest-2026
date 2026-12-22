@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover Campus Fest 2026: activities, performances, food, and student experiences.">
+  <title>Campus Fest 2026 | Event Promotion</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Internal CSS: page-specific styling demonstration */
+    .announcement { background: #fff4dc; color: #74450a; border-left: 4px solid #f0a52b; padding: 12px 16px; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Campus Fest home">CAMPUS<span>FEST</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav id="mainNav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#highlights">Highlights</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#register">Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow">ONE CAMPUS. MANY EXPERIENCES.</p>
+        <h1>Make memories.<br><span>Meet your people.</span></h1>
+        <p class="hero-copy">A day packed with creativity, music, food, competitions, and student talent.</p>
+        <a class="btn btn-primary" href="#register">Reserve your spot</a>
+        <p class="event-meta">20 December 2026 <span>•</span> IOBM Campus, Karachi</p>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container narrow">
+        <p class="eyebrow">THE EXPERIENCE</p>
+        <h2>What is Campus Fest?</h2>
+        <p>Campus Fest is a student-focused celebration designed to bring the university community together. Explore creative showcases, connect with societies, enjoy food stalls, and take part in friendly activities throughout the day.</p>
+        <div class="announcement" role="note">Registration is free for students. Submit the form below to express your interest.</div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="highlights">
+      <div class="container">
+        <p class="eyebrow">SOMETHING FOR EVERYONE</p>
+        <h2>Festival highlights</h2>
+        <div class="cards">
+          <article class="feature-card"><div class="feature-icon">🎤</div><h3>Live performances</h3><p>Enjoy student performances and a lively campus atmosphere.</p></article>
+          <article class="feature-card"><div class="feature-icon">🎨</div><h3>Creative corner</h3><p>Explore art, photography, projects, and student-led showcases.</p></article>
+          <article class="feature-card"><div class="feature-icon">🏆</div><h3>Games & challenges</h3><p>Join friendly competitions and cheer on your classmates.</p></article>
+          <article class="feature-card"><div class="feature-icon">🍔</div><h3>Food street</h3><p>Discover a variety of snacks and refreshments at student stalls.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="schedule">
+      <div class="container">
+        <p class="eyebrow">PLAN YOUR DAY</p>
+        <h2>Event schedule</h2>
+        <div class="schedule">
+          <div><time>10:00 AM</time><p><strong>Opening ceremony</strong><br>Welcome and festival introduction</p></div>
+          <div><time>11:00 AM</time><p><strong>Society showcases</strong><br>Explore student clubs and projects</p></div>
+          <div><time>01:00 PM</time><p><strong>Food street & games</strong><br>Take a break and join activities</p></div>
+          <div><time>03:00 PM</time><p><strong>Live performances</strong><br>Music, talent, and closing moments</p></div>
+        </div>
+        <p class="small-note">Schedule is a sample programme for this lab project.</p>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="register">
+      <div class="container register-grid">
+        <div>
+          <p class="eyebrow">BE PART OF IT</p>
+          <h2>Save your place.</h2>
+          <p>Complete the form to register your interest in Campus Fest 2026.</p>
+          <p class="contact-line">Questions? <a href="mailto:campusfest@example.com">campusfest@example.com</a></p>
+        </div>
+        <form id="registrationForm" class="register-form" novalidate>
+          <label for="fullName">Full name</label>
+          <input id="fullName" name="fullName" type="text" placeholder="Enter your name" required minlength="2">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="name@example.com" required>
+          <label for="interest">Area of interest</label>
+          <select id="interest" name="interest" required>
+            <option value="">Choose an activity</option>
+            <option>Live performances</option><option>Creative corner</option><option>Games & challenges</option><option>Food street</option>
+          </select>
+          <button class="btn btn-primary form-btn" type="submit">Submit registration</button>
+          <p id="formMessage" class="form-message" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© 2026 Campus Fest. Student event concept for ICT Lab 13.</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+  <!-- Inline CSS demonstration: one element styled directly. -->
+  <p style="display:none;">This hidden line demonstrates inline CSS styling.</p>
+</body>
+</html>
